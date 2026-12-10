@@ -1,0 +1,15 @@
+{
+	"source": "andabove/skills",
+	"skillPath": "skills/untangle-codebase/SKILL.md",
+	"upstream": {
+		"repo": "caldoai/skills",
+		"path": "skills/untangle-codebase",
+		"ref": "d5b68dace378219890d821adb3685538e2c69b04",
+		"license": "MIT"
+	},
+	"adapted": [
+		"removed upstream `disable-model-invocation: true`; an installed user-invoked skill is invisible to the agent, so a typed invocation fails in any runtime that does not expand the skill name first",
+		"gave the description trigger branches, limited to an explicit whole-codebase refactor request, so the always-loaded pointer says when to load the skill",
+		"fixed the typo \"a workaround om the codebase\" to \"a workaround in the codebase\""
+	]
+}
