@@ -1,0 +1,13 @@
+{
+	"source": "andabove/skills",
+	"skillPath": "skills/prune-tests/SKILL.md",
+	"upstream": {
+		"repo": "caldoai/skills",
+		"path": "skills/prune-tests",
+		"ref": "d5b68dace378219890d821adb3685538e2c69b04",
+		"license": "MIT"
+	},
+	"adapted": [
+		"gave the description trigger branches, so the always-loaded pointer says when to load the skill"
+	]
+}
