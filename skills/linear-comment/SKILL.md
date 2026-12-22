@@ -31,7 +31,7 @@ Drop `Gaps` when there are none. Say so in the first line instead.
 
 ## Rules
 
-**Under 250 words.**
+**Write for someone scanning the ticket.** Include what tells them its state, the evidence and what is needed next, and leave out how the work went.
 
 **Quote the criteria from the ticket.** Not a summary of them. A reader should be able to
 tick boxes against the description without translating.
@@ -71,7 +71,7 @@ blocked, or needs them? If not, rewrite it before anything else.
 
 ## Filing it
 
-Post with `save_comment` on the issue, using `issueId`.
+Post with `PostComment`, with `target` set to `{ type: "Issue", id }`. The id is the issue's UUID: find it with `SearchEntities`.
 
 **Every comment sets the status.** List the issue's team statuses each time, because they
 change, and move the issue to the one that matches the first line, which is the reason for

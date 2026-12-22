@@ -20,6 +20,7 @@
     "added the sections 'The renames you meet most', 'Changes that still compile' and 'Where the docs disagree with 4.0.0', each proven against 4.0.0, with three new reference files: effect-v3-to-v4-renames.md, effect-v3-to-v4-removed.md and effect-v3-to-v4-errata.md",
     "Repo-Level Changes: added @effect/atom-* to the separate packages, scoped version alignment to the runtime release train (the @effect/tsgo and @effect/language-service tooling has no 4.0.0 release), added the latest-versus-rc install note, and corrected the unstable-modules bullet: 4.0.0 removed the effect/unstable/* paths, so effect/http replaces effect/unstable/http; added that imports use the direct module path from the Import Map, not the barrel",
     "Hard Prohibitions: added that each replacement must exist in the v4 source",
-    "Done Condition: 'fundamentally' became 'mostly' and 'and nowhere else' was dropped, because the runtime changes in 'Changes that still compile' do not surface in the type-check; added those changes to the final summary"
+    "Done Condition: 'fundamentally' became 'mostly' and 'and nowhere else' was dropped, because the runtime changes in 'Changes that still compile' do not surface in the type-check; added those changes to the final summary",
+    "sub-agents are for a migration across many modules, one per module or group of files, instead of one per file"
   ]
 }

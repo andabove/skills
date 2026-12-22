@@ -2,5 +2,8 @@
   "source": "andabove/skills",
   "skillPath": "skills/linear-comment/SKILL.md",
   "origin": "original",
-  "license": "MIT"
+  "license": "MIT",
+  "changes": [
+    "2026-12-22: names the current Linear tools (names, fields and UUIDs); the 250-word cap became a description of the reader"
+  ]
 }

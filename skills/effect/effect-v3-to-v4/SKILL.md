@@ -17,7 +17,7 @@ Work through these steps in order; each one is detailed in the section named.
 2. **Read `MIGRATION.md`** and `ls .repos/effect/migration/` for the background and guide index. See **Reading Order**.
 3. **Migrate `package.json`** - remove consolidated packages, align every remaining Effect package on one v4 version. Do this before type-checking, or the first run drowns in unresolved-import noise from packages that no longer exist. See **Repo-Level Changes**.
 4. **Run the project's type-check** (e.g. `tsc --noEmit`) to get the initial error inventory.
-5. **Iterate until the type-check is clean.** For each error, resolve the API through the lookup discipline - check **The renames you meet most** first, then search `migration/v3-to-v4.md` for the symbol, escalate per **Reading Order** - then fix the call site, delegating per-file fixes to sub-agents per **Delegating to Sub-Agents**. Never silence an error instead of resolving it; see **Hard Prohibitions**.
+5. **Iterate until the type-check is clean.** For each error, resolve the API through the lookup discipline - check **The renames you meet most** first, then search `migration/v3-to-v4.md` for the symbol, escalate per **Reading Order** - then fix the call site. For a migration across many modules, see **Delegating to Sub-Agents**. Never silence an error instead of resolving it; see **Hard Prohibitions**.
 6. **Fix the runtime changes the type-check cannot see.** See **Changes that still compile**.
 7. **Finish** - type-check clean; run tests and report their outcome honestly (not a gate); write the final summary. See **Done Condition**.
 
@@ -175,9 +175,9 @@ Faithful per-API lookup alone still yields a broken `package.json`. Handle these
 
 ## Delegating to Sub-Agents
 
-Per-file migration work is context-hungry; do it in sub-agents so the main session's context survives the whole migration.
+Migrate a handful of files yourself. When the migration spans many modules, split it among sub-agents so the main session's context survives.
 
-- Spawn one sub-agent per file (or per module), giving it the specific v3 symbols to resolve in that file.
+- Give each sub-agent a module or a group of related files, with the specific v3 symbols to resolve there.
 - The sub-agent returns the edit and the mappings it used; the main session keeps the error inventory and the running summary.
 - Sub-agents inherit the same lookup discipline (**Reading Order**, the `rg` recipes) and **Hard Prohibitions**.
 - The reference doc is never read whole in a sub-agent either - a blown sub-agent context still costs the migration that file.

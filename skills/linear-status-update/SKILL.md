@@ -39,7 +39,7 @@ Drop `Risks` when there are none, and `Needs a decision` when nothing is waiting
 date. If the date moved, or the scope did, that is the first line and not a detail in
 paragraph three.
 
-**Under 300 words.**
+**Write for someone who reads one update a week.** Include what changed for them, what could move the date and what they must decide.
 
 **Leave out milestone progress.** Linear shows milestone percentages above the update.
 Restating them is the most common way these updates get long.
@@ -87,9 +87,9 @@ Find the project or initiative the work belongs to in the `## Linear` section of
 repository's agent instructions. If there is no such section, run
 [the setup](references/linear-setup.md) first.
 
-Use `save_status_update` with `type`, `health`, and `body`, plus the target:
+Both tools publish at once and take `health`, `body` and the target's UUID, which `SearchEntities` finds:
 
-- A project: `type: "project"` and `project` set to its name.
-- An initiative: `type: "initiative"` and `initiative` set to its name.
+- A project: `CreateProjectUpdate` with `projectId`.
+- An initiative: `CreateInitiativeUpdate` with `initiativeId`.
 
 Health values are `onTrack`, `atRisk`, `offTrack`.

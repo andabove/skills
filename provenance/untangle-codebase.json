@@ -10,6 +10,7 @@
 	"adapted": [
 		"removed upstream `disable-model-invocation: true`; an installed user-invoked skill is invisible to the agent, so a typed invocation fails in any runtime that does not expand the skill name first",
 		"gave the description trigger branches, limited to an explicit whole-codebase refactor request, so the always-loaded pointer says when to load the skill",
-		"fixed the typo \"a workaround om the codebase\" to \"a workaround in the codebase\""
+		"fixed the typo \"a workaround om the codebase\" to \"a workaround in the codebase\"",
+		"the final search runs in the session, with subagents only for a codebase too large for one pass; dropped the do-not-stop line, because the done list already defines the end"
 	]
 }
