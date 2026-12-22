@@ -9,6 +9,6 @@
   },
   "adapted": [
     "replaced emoji markers in the round format with plain-text labels to match shared repo and consuming repo copy rules",
-    "fact-finding now prefers subagents when available and falls back to inline lookup when they are not"
+    "fact-finding is done inline, with a subagent only for a wide exploration across many files"
   ]
 }

@@ -9,6 +9,7 @@
 	},
 	"adapted": [
 		"removed upstream `disable-model-invocation: true` and `allow_implicit_invocation: false`; an installed user-invoked skill is invisible to the agent, so a typed invocation fails in any runtime that does not expand the skill name first",
-		"gave the description trigger branches, so the always-loaded pointer says when to load the skill"
+		"gave the description trigger branches, so the always-loaded pointer says when to load the skill",
+		"coding standards apply in both stages: the implementation agent applies them, the review agent checks them and checks enforce the mechanical ones, to agree with `code-style`; no longer assumes a CODING_STANDARDS.md file"
 	]
 }

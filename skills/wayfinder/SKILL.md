@@ -51,7 +51,7 @@ The whole map at low resolution, loaded once per session. Open tickets are **not
 
 ### Tickets
 
-Each ticket is a file at `docs/plans/<effort>/tickets/NN-<slug>.md`, numbered from `01`; the number is its identity. Its body is the question, sized to one 100K token agent session:
+Each ticket is a file at `docs/plans/<effort>/tickets/NN-<slug>.md`, numbered from `01`; the number is its identity. Its body is the question, sized to one agent session of at most 220K tokens, where Claude compacts it:
 
 ```markdown
 Type: <research | prototype | grilling | task>

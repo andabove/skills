@@ -12,6 +12,7 @@
 		"reworded step 1's 'Use why step 2' pointer to a plain instruction to pull the PR and commits",
 		"dropped step 4's 'Same rules as why' cross-reference; the rules it pointed at are stated inline",
 		"removed upstream `disable-model-invocation: true`; an installed user-invoked skill is invisible to the agent, so a typed invocation fails in any runtime that does not expand the skill name first",
-		"kept step 5 \"If you can't prove it cheaply, mark it unproven. Don't round up.\" and \"Only the real ones.\" on Risks, which upstream cut after the pin: marking what was not confirmed and filtering to real risks are the review asks the Opus 5.5 prompting guide recommends"
+		"kept step 5 \"If you can't prove it cheaply, mark it unproven. Don't round up.\" and \"Only the real ones.\" on Risks, which upstream cut after the pin: marking what was not confirmed and filtering to real risks are the review asks the Opus 5.5 prompting guide recommends",
+		"step 6 asks several models directly; the `arena` skill it named does not ship here"
 	]
 }

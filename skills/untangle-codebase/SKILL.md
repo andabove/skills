@@ -86,14 +86,14 @@ If the user chose Tests, do this last, because tests are your regression safety 
 
 **5. Check, and repeat until done**
 
-Have subagents search for special cases, hidden links, needless links and surplus. **Do not stop until there is nothing worth fixing left.**
+Search again for special cases, hidden links, needless links and surplus. When the codebase is too large to search in one pass, split it by area among subagents.
 
 You're done when:
 
 - **As few special cases are left in the system as possible.** How many remain is the best measure of how close you are.
 - A typical change lands in one place.
 - Every import is reasonable, and nothing imports anything more volatile than itself.
-- Subagents have no issues left that are worth fixing.
+- A fresh search finds nothing worth fixing.
 - Intended behavior is the same as when you started, apart from bugs the refactor fixed. Test this at the end.
 
 **Tips**

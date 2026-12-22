@@ -33,7 +33,7 @@ Drop `Out of scope` when nothing is likely to be assumed. Never drop the other f
 
 ## Rules
 
-**Under 200 words in total.** If it will not fit, the ticket is two tickets.
+**One outcome per ticket.** A stakeholder should grasp it in one read. If it needs two outcomes, it is two tickets.
 
 **Acceptance criteria are observable.** Someone who has never seen the code must be able
 to decide true or false. "Onboarding works" is not a criterion. "A new member receives a
@@ -92,8 +92,9 @@ has to come back and ask.
   High when it blocks other work, Low for polish, Medium otherwise.
 - **Estimate.** From the team's scale, when it has one.
 - **Labels.** One type label, plus the repository label when there is one.
-- **Parent and order.** When the work belongs to an existing parent issue, file it as a
-  sub-issue with `parentId`. When it must land before or after another issue, set `blocks`
-  or `blockedBy`.
+- **Parent and order.** When the work belongs to an existing parent issue, set
+  `parent` to `{ id }` in `CreateIssue`. When it must land before or after another issue, add
+  `{ isBlocking }` or `{ isBlockedBy }` to `relationships`. Each takes an issue's UUID, which
+  `SearchEntities` finds.
 
 Leave milestone and cycle unset, because the team plans those.
